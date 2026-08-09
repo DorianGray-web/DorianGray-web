@@ -81,16 +81,30 @@ It will depend on learning how to combine specialized agents, development tools,
 
 ## 🎯 Current Focus
 
-- AI-assisted software development
+- AI engineering workflows
 - Multi-agent and multi-model workflows
 - Context optimization for coding agents
 - Open Source project development
 - Python automation
-- Web monitoring and notification systems
+- Evidence-first monitoring systems
+- Privacy-first notification architecture
 - Google Workspace integrations
 - Document and data processing
 - Audio and video analysis
 - Practical tools for real operational problems
+
+---
+
+## 🧭 Engineering Practices
+
+- Architecture Decision Records (ADR)
+- Evidence-first development
+- Immutable, schema-versioned contracts
+- Privacy by design
+- Research reproducibility
+- AI-assisted architecture review
+- Governance before capability promotion
+- Deterministic offline testing
 
 ---
 
@@ -120,22 +134,29 @@ An open-source project designed to monitor appointment availability at Ukrainian
 
 The project aims to help Ukrainians abroad detect newly available appointment slots and receive timely notifications.
 
-### Planned capabilities
+The project currently includes:
 
-- Monitoring multiple service centres and providers
-- Configurable country and location selection
-- Email, push, and messenger notifications
-- Modular provider architecture
-- Privacy-oriented data processing
-- Support for manual CAPTCHA interaction where required
-- Multilingual user documentation
-- Extensible monitoring and notification components
+- Evidence-first discovery across 17 governance-approved provider profiles
+- Multi-provider monitoring with immutable, schema-versioned observations
+- ADR-driven architecture and capability governance
+- An offline notification domain with SQLite delivery-job persistence and a local delivery worker
+- Engineering telemetry and discovery-quality methodology
+- A reproducible research workflow with readiness gates
 
-**Current stage:** Research, architecture, documentation, and early development.
+### Engineering highlights
+
+- Immutable observations and contracts
+- Privacy-first architecture
+- HTTP-first monitoring
+- Bounded Playwright fallback
+- Governance-driven capability promotion
+- Architecture Protection CI
+
+**Current stage:** Active development. Provider discovery, research infrastructure, and offline notification components are implemented; production delivery adapters and a user-facing notification service remain planned.
 
 **Technologies and concepts:**
 
-Python • Web Monitoring • Notifications • Provider Architecture • Privacy • AI-Assisted Development
+Python • Evidence-First Monitoring • SQLite • Notifications • Provider Architecture • Privacy • AI Engineering
 
 🔗 [View repository](https://github.com/DorianGray-web/UA-Passport-Slot-Monitor)
 
@@ -298,14 +319,15 @@ My development process frequently involves several AI systems working alongside 
 A typical workflow may include:
 
 1. Real-world problem identification
-2. Research and requirements analysis
-3. Architecture brainstorming with multiple AI models
-4. Project documentation and decision tracking
-5. Implementation using coding agents
-6. Code review by another AI model
-7. Local testing and debugging
-8. Git-based version control
-9. Public release and iterative improvement
+2. Evidence gathering and requirements analysis
+3. Multi-model architecture review
+4. Architecture Decision Records and documentation
+5. AI-assisted implementation
+6. Independent AI code review
+7. Automated validation and local testing
+8. Architecture guards
+9. Research verification
+10. Public release and iterative improvement
 
 I treat AI as a development partner, but architecture decisions, validation, testing, security, and final responsibility remain human-controlled.
 
@@ -365,9 +387,9 @@ This technical background naturally evolved into software projects involving vid
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DorianGray-web&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DorianGray-web&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DorianGray-web&layout=compact&theme=github_dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DorianGray-web&theme=github_dark)
 
 ---
 
