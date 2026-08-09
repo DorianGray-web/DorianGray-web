@@ -387,9 +387,9 @@ This technical background naturally evolved into software projects involving vid
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DorianGray-web&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DorianGray-web&theme=github_dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DorianGray-web&layout=compact&theme=github_dark)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DorianGray-web&theme=github_dark)
 
 ---
 
